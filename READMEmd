@@ -1,0 +1,11 @@
+# Termux WiFi Monitor
+
+A simple tool to scan your WiFi network and view details of connected devices.
+
+## Installation
+```bash
+pkg update && pkg upgrade
+pkg install git python nmap
+git clone https://github.com/YOURNAME/wifi-monitor.git
+cd wifi-monitor
+chmod +x wifi_scan.py
